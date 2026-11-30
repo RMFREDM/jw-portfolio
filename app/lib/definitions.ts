@@ -28,3 +28,21 @@ export type Project = {
 	image: string;
 	url: string;
 };
+
+// define a type for forecast objects
+export type Forecast = {
+	loading: boolean;
+	noData: boolean;
+	number: number;
+	name: string;
+	startTime: string;
+	endTime: string;
+	isDaytime: boolean;
+	temperature: number;
+	temperatureUnit: string;
+	windDirection: string;
+	windSpeed: string;
+	probabilityOfPrecipitation: { unitCode: string; value: number };
+	shortForecast: string;
+	detailedForecast: string;
+};

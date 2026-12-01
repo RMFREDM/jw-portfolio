@@ -3,12 +3,13 @@ import AccountNavSection from "../account/AccountNavSection";
 import { Suspense } from "react";
 import AccountNavSectionSkeleton from "../account/AccountNavSectionSkeleton";
 import WeatherNavSection from "../weather/WeatherNevSection";
+import WeatherNavSectionSkeleton from "../weather/WeatherNavSectionSkeleton";
 
 export default function PortfolioNav() {
 	return (
 		<nav
 			id="portfolio-nav"
-			className="bg-sky-100 rounded h-10 flex flex-row p-1 px-10 justify-between"
+			className="bg-sky-100 rounded h-fit flex flex-row p-1 px-10 justify-between"
 		>
 			<Link
 				href={"/"}
@@ -25,7 +26,9 @@ export default function PortfolioNav() {
 			<Suspense fallback={<AccountNavSectionSkeleton />}>
 				<AccountNavSection />
 			</Suspense>
-			<WeatherNavSection />
+			<Suspense fallback={<WeatherNavSectionSkeleton />}>
+				<WeatherNavSection />
+			</Suspense>
 		</nav>
 	);
 }

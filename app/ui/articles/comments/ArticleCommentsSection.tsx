@@ -9,7 +9,7 @@ export default async function ArticleCommentsSection(props: {
 
 	return (
 		<div id="comments-section p-1">
-			<h2 className="text-2xl">Comments</h2>
+			<h2 className="text-2xl font-serif">Comments</h2>
 			<CommentsList articleId={props.articleId} />
 			{user && <CommentForm articleId={props.articleId} />}
 		</div>

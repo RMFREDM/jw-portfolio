@@ -4,7 +4,9 @@ import CreateAccountForm from "../ui/account/CreateAccountForm";
 export default function Page() {
 	return (
 		<>
-			<h1 className="text-3xl flex justify-center">Create Account</h1>
+			<h1 className="text-3xl font-serif flex justify-center">
+				Create Account
+			</h1>
 			<p className="flex justify-center">
 				Already have an account?{" "}
 				<Link

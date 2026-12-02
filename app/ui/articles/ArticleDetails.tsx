@@ -8,7 +8,7 @@ export default async function ArticleDetails(props: {
 
 	return (
 		<div className="p-1">
-			<h1 className="text-3xl">{article.title}</h1>
+			<h1 className="text-3xl font-serif">{article.title}</h1>
 			<p className="whitespace-pre-wrap mb-10">{article.contents}</p>
 			<ArticleCommentsSection articleId={article.id} />
 		</div>

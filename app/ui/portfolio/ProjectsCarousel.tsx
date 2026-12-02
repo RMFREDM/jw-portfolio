@@ -65,17 +65,17 @@ export default function ProjectsCarousel() {
 			id="project-carousel"
 			className="border rounded bg-sky-100 p-1 w-200"
 		>
-			<h2 className="text-xl">View my projects!</h2>
+			<h2 className="text-xl font-serif">View my projects!</h2>
 			<nav id="scroll-buttons">
 				<button
 					onClick={onDecrementProject}
-					className="border rounded bg-gray-200 active:bg-gray-300 hover:cursor-pointer h-fit px-1 mx-1"
+					className="border rounded bg-gray-200 active:bg-gray-300 hover:cursor-pointer hover:drop-shadow-xl h-fit px-1 mx-1"
 				>
 					&lt;
 				</button>{" "}
 				<button
 					onClick={onIncrementProject}
-					className="border rounded bg-gray-200 active:bg-gray-300 hover:cursor-pointer h-fit px-1 mx-1"
+					className="border rounded bg-gray-200 active:bg-gray-300 hover:cursor-pointer hover:drop-shadow-xl h-fit px-1 mx-1"
 				>
 					&gt;
 				</button>

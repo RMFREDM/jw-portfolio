@@ -4,7 +4,7 @@ import LoginForm from "../ui/account/LoginForm";
 export default function Page() {
 	return (
 		<>
-			<h1 className="text-3xl flex justify-center">Log In</h1>
+			<h1 className="text-3xl font-serif flex justify-center">Log In</h1>
 			<p className="flex justify-center">
 				No account?{" "}
 				<Link

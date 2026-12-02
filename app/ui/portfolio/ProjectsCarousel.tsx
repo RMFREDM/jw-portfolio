@@ -31,9 +31,7 @@ const projectsList: Array<Project> = [
 export default function ProjectsCarousel() {
 	// use state and a ref to control the actively viewed project
 	const [projectNum, setProjectNum] = useState(0);
-	const projectsRef = Array(projectsList.length)
-		.fill(0)
-		.map((i) => useRef(null));
+	const projectsRef = useRef<HTMLElement[]>([]);
 
 	function onDecrementProject() {
 		let newProjectNum = projectNum - 1;
@@ -55,7 +53,7 @@ export default function ProjectsCarousel() {
 		setProjectNum(newProjectNum);
 
 		setProjectNum(newProjectNum);
-		projectsRef[newProjectNum].current.scrollIntoView({
+		projectsRef.current[newProjectNum].scrollIntoView({
 			behavior: "smooth",
 			block: "nearest",
 			inline: "center",
@@ -84,7 +82,12 @@ export default function ProjectsCarousel() {
 			</nav>
 			<div className="flex justify-between overflow-hidden">
 				{projectsList.map((project, i) => (
-					<div key={i} ref={projectsRef[i]}>
+					<div
+						key={i}
+						ref={(element) => {
+							projectsRef.current[i] = element as HTMLElement;
+						}}
+					>
 						<ProjectDisplay project={project} />
 					</div>
 				))}

@@ -18,7 +18,7 @@ export default function ContactForm() {
 		<form
 			id="contact-form"
 			action={formAction}
-			className="border rounded bg-gray-200 w-fit p-1"
+			className="border rounded bg-gray-100 w-fit p-1"
 		>
 			<div id="message-section" className="flex justify-center">
 				<label htmlFor="message" className="m-1">
@@ -53,7 +53,7 @@ export default function ContactForm() {
 			<button
 				type="submit"
 				aria-disabled={isLoading}
-				className="align-center border rounded bg-gray-300 hover:bg-gray-400 active:bg-gray-500 disabled:bg-gray-100 h-fit w-fit px-1"
+				className="align-center border rounded bg-gray-300 hover:drop-shadow-lg active:bg-gray-400 disabled:bg-gray-100 h-fit w-fit px-1"
 			>
 				Submit
 			</button>

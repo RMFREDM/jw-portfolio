@@ -39,7 +39,7 @@ export default async function AccountNavSection() {
 							await signOut({ redirectTo: "/" });
 						}}
 					>
-						<button className="text-default hover:text-blue-500 active:text-indigo-800 hover:tracking-wide hover:cursor-pointer">
+						<button className="text-default hover:text-blue-500 active:text-indigo-800 hover:tracking-wide hover:cursor-pointer w-fit mx-1">
 							Log Out
 						</button>
 					</form>

@@ -11,7 +11,7 @@ export default function Page() {
 	return (
 		<div className="flex justify-center text-center w-full p-1">
 			<div>
-				<h1 className="text-3xl">JW Articles</h1>
+				<h1 className="text-3xl font-serif">JW Articles</h1>
 				<p>Read my articles!</p>
 				<Suspense fallback={<ArticlesListSkeleton />}>
 					<ArticlesList />

@@ -7,7 +7,7 @@ export default async function ContactSection() {
 
 	return (
 		<div id="contact-section" className="p-1 m-1">
-			<h2 className="text-xl">Contact me!</h2>
+			<h2 className="text-xl font-serif">Contact me!</h2>
 			{!user && (
 				<p>
 					<Link

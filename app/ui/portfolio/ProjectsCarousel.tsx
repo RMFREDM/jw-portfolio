@@ -63,7 +63,7 @@ export default function ProjectsCarousel() {
 	return (
 		<div
 			id="project-carousel"
-			className="border rounded bg-sky-100 p-1 w-200"
+			className="border rounded bg-sky-100 p-1 w-screen md:w-200"
 		>
 			<h2 className="text-xl font-serif">View my projects!</h2>
 			<nav id="scroll-buttons">
